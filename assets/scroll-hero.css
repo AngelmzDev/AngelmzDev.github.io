@@ -1,0 +1,47 @@
+/* Portada ligada al scroll: escritorio -> se levanta -> escaneo. Sin JS o con movimiento reducido se ve el primer plano. */
+.video-stage{display:none}
+#home.sh{display:block;position:relative;min-height:0;height:520vh;padding:0;overflow:visible}
+.sh-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#7d3342;color:#fff}
+.sh-dev{position:absolute;right:2vw;top:14vh;font:italic 700 34vh/1 "Segoe Script","Brush Script MT",cursive;color:#f3f0e9;opacity:.16;transform:rotate(-8deg);pointer-events:none}
+.sh-stage .hero-content{position:absolute;left:var(--gutter);top:50%;translate:0 -50%;width:min(40vw,560px);z-index:4}
+.sh-stage .hero-bottom{position:absolute;left:var(--gutter);right:var(--gutter);bottom:22px;z-index:4}
+.sh-mesa{position:absolute;right:8vw;bottom:1vh;height:84vh;aspect-ratio:var(--ar,.72)}
+.sh-mesa img,.sh-pers img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.3))}
+.sh-azul{position:absolute;inset:0 0 -12%;z-index:2;background:radial-gradient(ellipse at 50% 75%,#1466c4 0,#0a2f7a 45%,#06184a 100%);clip-path:polygon(0 7%,9% 3%,21% 6%,34% 1%,47% 5%,61% 2%,74% 6%,88% 1%,100% 4%,100% 100%,0 100%);transform:translateY(101%)}
+.sh-azul::before{content:"";position:absolute;inset:40% -30% -20%;background:repeating-linear-gradient(90deg,rgba(140,210,255,.22) 0 1px,transparent 1px 70px),repeating-linear-gradient(rgba(140,210,255,.22) 0 1px,transparent 1px 46px);transform:perspective(420px) rotateX(62deg);-webkit-mask-image:linear-gradient(transparent,#000 40%)}
+.sh-pers{position:absolute;left:50%;top:0;width:0;height:0;z-index:3;opacity:0}
+.sh-pers img{inset:auto;left:-31vh;bottom:0;width:62vh;height:100%}
+.sh-pers #sh-holo{filter:drop-shadow(0 0 10px #35c8ff) drop-shadow(0 0 3px #9ee8ff)}
+.sh-scan{position:absolute;left:-17vh;width:34vh;height:3px;background:#bdf3ff;box-shadow:0 0 18px 6px #35c8ff;opacity:0}
+.sh-peana{position:absolute;left:50%;bottom:7vh;width:34vh;height:7vh;translate:-50% 0;z-index:2;border-radius:50%;border:3px solid #6fdcff;box-shadow:0 0 30px #35c8ff,inset 0 0 24px #35c8ff;opacity:0}
+.sh-num{position:absolute;left:50%;bottom:2vh;translate:-50% 0;z-index:4;font:600 22px/1 Consolas,monospace;color:#bdf3ff;opacity:0}
+.sh-ficha{position:absolute;z-index:4;width:min(26vw,320px);padding:16px 18px;background:#f3ead2;color:#1d1a16;box-shadow:0 12px 30px rgba(0,0,0,.35);font:15px/1.45 Consolas,"Courier New",monospace;opacity:0;rotate:-1.5deg}
+.sh-ficha b{display:block;font-size:19px;margin-bottom:4px}
+.sh-ficha.f1{right:calc(50% + 22vh);top:20vh}
+.sh-ficha.f2{left:calc(50% + 22vh);top:40vh;rotate:1.5deg}
+.sh-ficha.f3{right:calc(50% + 22vh);top:60vh}
+.sh-sueno{display:block;width:min(360px,80%);height:auto;margin:28px auto 0;animation:sh-respira 4s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes sh-respira{50%{transform:scaleY(1.018)}}
+@media (max-width:820px),(orientation:portrait){
+ .sh-stage .hero-content{top:80px;translate:0;width:auto;right:var(--gutter)}
+ .sh-mesa{right:50%;translate:50% 0;height:46svh;bottom:7vh}
+ .sh-stage .hero-bottom{bottom:8px}
+ .sh-ficha{width:auto;left:5vw!important;right:5vw!important;padding:9px 12px;font-size:12px}
+ .sh-ficha b{font-size:14px}
+ .sh-ficha.f1{top:84px}.sh-ficha.f2{top:auto;bottom:132px}.sh-ficha.f3{top:auto;bottom:48px}
+}
+@media (prefers-reduced-motion:reduce){#home.sh{height:100svh}.sh-sueno{animation:none}}
+
+/* aviso temporal: quitar este bloque y .sh-obra cuando el portfolio esté terminado */
+.sh-obra{position:absolute;left:0;right:0;top:78px;z-index:5;margin:0;padding:10px 12px;text-align:center;background:#ffcc1d;color:#1d1a16;border-block:10px solid transparent;border-image:repeating-linear-gradient(45deg,#1d1a16 0 14px,#ffcc1d 14px 28px) 10;font:900 clamp(28px,5.5vw,72px)/1 var(--font-heading);letter-spacing:.04em}
+.sh-obra small{display:block;font:600 clamp(12px,1.3vw,18px)/1.4 var(--font-body);letter-spacing:0;margin-top:4px}
+#home.sh .sh-stage .hero-content{top:58%}
+@media (max-width:820px),(orientation:portrait){
+ #home.sh .sh-stage .hero-content{top:176px}
+ .sh-mesa{height:32svh;bottom:6vh}
+}
+@media (max-width:820px) and (max-height:740px){
+ .sh-stage .hero-description,.sh-stage .intro-label{display:none}
+ .sh-mesa{height:28svh}
+}
+@media (min-width:821px) and (orientation:landscape){.sh-mesa{height:calc(100% - 210px)}}

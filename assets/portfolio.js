@@ -26,7 +26,9 @@
   const MAX_YAW = GAZE_POSES[GAZE_POSES.length - 1];
   const SRC_W = 1280, SRC_H = 720;
   const HEAD = { x: 650 / SRC_W, y: 280 / SRC_H }; // eyes, in source coords
-  const frames = GAZE_POSES.map((_, i) => {
+  // .is-static = still avatar. Remove the class (and restore the poster) to get the gaze back.
+  const isStatic = stage.classList.contains('is-static');
+  const frames = (isStatic ? [] : GAZE_POSES).map((_, i) => {
     const img = new Image();
     img.decoding = 'async';
     img.src = `assets/gaze/${String(i).padStart(2, '0')}.webp`;
@@ -150,7 +152,7 @@
     motionButton.disabled = true;
   }
 
-  Promise.all(frames.map(img => img.decode ? img.decode() : new Promise((ok, ko) => {
+  if (!isStatic) Promise.all(frames.map(img => img.decode ? img.decode() : new Promise((ok, ko) => {
     img.onload = ok; img.onerror = ko;
   }))).then(() => {
     ready = true;

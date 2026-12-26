@@ -11,17 +11,22 @@
   <meta property="og:description" content="Estudiante de DAM centrado en una formación sólida y en proyectos que aporten valor real.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://angelmzdev.github.io/">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://angelmzdev.github.io/assets/avatar-traje.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="twitter:title" content="AngelmzDev - Portfolio de desarrollo de software">
   <meta name="twitter:description" content="Estudiante de DAM comprometido con una formación sólida, proyectos propios y mejora continua.">
   <link rel="stylesheet" href="assets/portfolio.css">
   <script src="assets/portfolio.js" defer></script>
-  <meta property="og:image" content="https://angelmzdev.github.io/assets/video/hero-poster.jpg">
-  <link rel="preload" as="image" href="assets/video/hero-poster.jpg" fetchpriority="high">
+  <meta name="darkreader-lock">
+  <link rel="stylesheet" href="assets/scroll-hero.css">
+  <script src="assets/scroll-hero.js" defer></script>
+  <meta property="og:image" content="https://angelmzdev.github.io/assets/avatar-traje.jpg">
+  <link rel="preload" as="image" href="assets/scroll/sentado.webp" fetchpriority="high">
 </head>
 <body>
 <a class="skip-link" href="#projects">Saltar a los proyectos</a>
-<div class="video-stage" aria-hidden="true"><img class="stage-poster" src="assets/video/hero-poster.jpg" alt="" decoding="async"><canvas id="hero-canvas"></canvas><div class="video-shade"></div></div>
+<div class="video-stage is-static"><img class="stage-poster" src="assets/avatar-traje.webp" alt="Ilustración de Ángel con traje, sentado frente a un portátil" width="1920" height="1080" decoding="async"><canvas id="hero-canvas" aria-hidden="true"></canvas><div class="video-shade" aria-hidden="true"></div></div>
 
 <header class="site-header" id="site-header">
   <a class="brand" href="#home" aria-label="AngelmzDev, inicio">AngelmzDev <span aria-hidden="true">✳︎</span></a>
@@ -35,7 +40,26 @@
 </div>
 
 <main id="main">
-  <section class="hero" id="home" aria-label="Presentación de AngelmzDev">
+  <section class="hero sh" id="home" aria-label="Presentación de AngelmzDev">
+  <div class="sh-stage">
+  <p class="sh-obra" id="sh-obra">EN CONSTRUCCIÓN<small>Este portfolio todavía no está terminado.</small></p>
+  <span class="sh-dev" aria-hidden="true">Dev</span>
+  <div class="sh-mesa" id="sh-mesa" style="--ar:0.6823">
+    <img src="assets/scroll/escritorio.webp" alt="" width="887" height="1300">
+    <img id="sh-sentado" src="assets/scroll/sentado.webp" alt="Ilustración de Ángel con traje trabajando en su escritorio" width="887" height="1300">
+  </div>
+  <div class="sh-azul" id="sh-azul" aria-hidden="true"></div>
+  <div class="sh-peana" id="sh-peana" aria-hidden="true"></div>
+  <div class="sh-pers" id="sh-pers" aria-hidden="true">
+    <img id="sh-levanta" src="assets/scroll/levanta.webp" alt="">
+    <img id="sh-pie" src="assets/scroll/pie.webp" alt="">
+    <img id="sh-holo" src="assets/scroll/holo.webp" alt="">
+    <div class="sh-scan" id="sh-scan"></div>
+  </div>
+  <div class="sh-num" id="sh-num" aria-hidden="true">000</div>
+  <div class="sh-ficha f1"><b>Ángel</b><span>Madrid. Estudiante de DAM en CES Juan Pablo II.</span></div>
+  <div class="sh-ficha f2"><b>Base</b><span>Técnico en SMR: sistemas operativos y redes.</span></div>
+  <div class="sh-ficha f3"><b>Intereses</b><span>Desarrollo, automatización, ciberseguridad e IA. Inglés B2.</span></div>
   <div class="hero-content">
     <p class="intro-label" aria-hidden="true">Hola, soy Ángel.<br>Ideas, código y aprendizaje continuo.</p>
     <h1 class="hero-title"><span class="sr-only">AngelmzDev. Aprendo, construyo y convierto ideas en software. ¿Qué creamos ahora?</span><span id="typewriter" aria-hidden="true">Aprendo, construyo y convierto ideas en software. ¿Qué creamos ahora?</span><span class="typing-cursor" id="typing-cursor" aria-hidden="true" hidden></span></h1>
@@ -47,7 +71,8 @@
     <p class="copy-status" id="copy-status" role="status"></p>
   </div>
   <div class="hero-bottom"><a class="scroll-cue" href="#projects"><span aria-hidden="true">↓</span> Sigue explorando</a>
-    <div class="video-controls" id="video-controls"><div class="video-controls-top"><label for="video-position" id="video-hint">Mueve el ratón para explorar ↔</label><button id="toggle-motion" type="button" aria-pressed="false" aria-label="Pausar interacción del vídeo" title="Pausar interacción del vídeo"><span class="motion-icon" aria-hidden="true">Ⅱ</span></button></div><input id="video-position" type="range" min="0" max="1000" value="613" step="1" aria-label="Dirección de la mirada" aria-valuetext="Mirando al frente" disabled><p id="video-status" class="sr-only" role="status"></p></div>
+    <div class="video-controls" id="video-controls" hidden><div class="video-controls-top"><label for="video-position" id="video-hint">Mueve el ratón para explorar ↔</label><button id="toggle-motion" type="button" aria-pressed="false" aria-label="Pausar interacción del vídeo" title="Pausar interacción del vídeo"><span class="motion-icon" aria-hidden="true">Ⅱ</span></button></div><input id="video-position" type="range" min="0" max="1000" value="613" step="1" aria-label="Dirección de la mirada" aria-valuetext="Mirando al frente" disabled><p id="video-status" class="sr-only" role="status"></p></div>
+  </div>
   </div>
 </section>
 
@@ -57,26 +82,31 @@
   <section id="projects" aria-labelledby="ph">
     <p class="sl ">01 — proyectos</p>
     <h2 class="st  " id="ph">Una idea.<br>Algo que <em>funciona.</em></h2>
-    <p class="sd  ">Herramientas, apuntes y laboratorios con repositorios públicos. Cada enlace permite consultar su alcance y documentación.</p>
+    <p class="sd  ">Aplicaciones, utilidades, apuntes y laboratorios personales, cada uno con su estado actual. Los enlaces llevan al repositorio o a la web del proyecto.</p>
     <div class="pg" id="pg" role="list" aria-label="Proyectos">
-<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/CodeFlow-Studio" target="_blank" rel="noopener noreferrer" aria-label="Explorar CodeFlow Studio en GitHub"><img src="assets/projects/codeflow-studio.webp" alt="Miniatura ilustrada de CodeFlow Studio" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">01 / Proyecto personal</span><h3 class="pt">CodeFlow Studio</h3><p class="pd2">Herramienta local de código abierto para explorar programas Java y Python mediante código, diagramas y ejecución paso a paso. Proyecto personal con documentación y descarga para Windows.</p><div class="tags"><span class="tag">Java / Python</span><span class="tag">Herramienta educativa</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/CodeFlow-Studio" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
-<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/Awtop" target="_blank" rel="noopener noreferrer" aria-label="Explorar Awtop en GitHub"><img src="assets/projects/awtop.webp" alt="Miniatura ilustrada de Awtop" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">02 / Proyecto personal</span><h3 class="pt">Awtop</h3><p class="pd2">Utilidad para Windows que permite elegir una ventana, mantenerla por encima de las demás y retirar su prioridad. Incluye código e instrucciones de uso y compilación.</p><div class="tags"><span class="tag">C# / .NET</span><span class="tag">Windows</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/Awtop" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
-<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/Java-Mastery-Notes" target="_blank" rel="noopener noreferrer" aria-label="Explorar Java-Mastery-Notes en GitHub"><img src="assets/projects/java-mastery-notes.webp" alt="Miniatura ilustrada de Java-Mastery-Notes" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">03 / Proyecto personal</span><h3 class="pt">Java-Mastery-Notes</h3><p class="pd2">Mi recorrido por Java básico hasta arrays: apuntes organizados por conceptos, trazas, ejercicios de práctica y soluciones explicadas para comprender cada paso.</p><div class="tags"><span class="tag">Java</span><span class="tag">Apuntes</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/Java-Mastery-Notes" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
-<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/instagram-auto-publisher" target="_blank" rel="noopener noreferrer" aria-label="Explorar instagram-auto-publisher en GitHub"><img src="assets/projects/instagram-auto-publisher.webp" alt="Miniatura ilustrada de instagram-auto-publisher" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">04 / Proyecto personal</span><h3 class="pt">instagram-auto-publisher</h3><p class="pd2">Guía paso a paso y prompts para construir con apoyo de IA un publicador de carruseles en Python mediante la API oficial de Instagram. Recurso de documentación.</p><div class="tags"><span class="tag">Guía</span><span class="tag">Automatización</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/instagram-auto-publisher" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
-<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/Wazuh-SOC-lab" target="_blank" rel="noopener noreferrer" aria-label="Explorar Wazuh-SOC-lab en GitHub"><img src="assets/projects/wazuh-soc-lab.webp" alt="Miniatura ilustrada de Wazuh-SOC-lab" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">05 / Proyecto personal</span><h3 class="pt">Wazuh-SOC-lab</h3><p class="pd2">Laboratorio documentado de Wazuh All-in-One sobre Ubuntu Server. Incluye instalación, configuración y una utilidad para restablecer la contraseña del administrador.</p><div class="tags"><span class="tag">Linux / Wazuh</span><span class="tag">Laboratorio</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/Wazuh-SOC-lab" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/CodeFlow-Studio" target="_blank" rel="noopener noreferrer" aria-label="Explorar CodeFlow Studio en GitHub"><img src="assets/projects/codeflow-studio.webp" alt="Miniatura ilustrada de CodeFlow Studio" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">01 / v0.2.0 · descarga para Windows</span><h3 class="pt">CodeFlow Studio</h3><p class="pd2">Para entender cómo se organiza un programa y qué ocurre al ejecutarlo. Herramienta local de código abierto que muestra código Java y Python con diagramas, ejecución paso a paso y variables, y permite exportar diagramas y trazas.</p><div class="tags"><span class="tag">Java / Python</span><span class="tag">Herramienta educativa</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/CodeFlow-Studio/releases/latest" target="_blank" rel="noopener noreferrer">Descargar ↗</a> <a class="pl" href="https://github.com/AngelmzDev/CodeFlow-Studio" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/FrameAtlas" target="_blank" rel="noopener noreferrer" aria-label="Explorar FrameAtlas en GitHub"><img src="assets/projects/frameatlas.webp" alt="Miniatura ilustrada de FrameAtlas" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">02 / Desarrollo temprano · v0.1</span><h3 class="pt">FrameAtlas</h3><p class="pd2">Para reunir referencias visuales a partir de vídeo sin subir archivos: importa vídeos, detecta escenas, extrae fotogramas, descarta duplicados y organiza una biblioteca local, con interfaz web en español.</p><div class="tags"><span class="tag">Python / FastAPI</span><span class="tag">React / TypeScript</span><span class="tag">FFmpeg / OpenCV</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/FrameAtlas" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://constituopo.amzdev.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="Abrir la web de ConstituOpo"><img src="assets/projects/constituopo.webp" alt="Miniatura ilustrada de ConstituOpo" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">03 / En desarrollo · publicado</span><h3 class="pt">ConstituOpo</h3><p class="pd2">Para leer, practicar y repasar la Constitución española en oposiciones, sin registro: lector de artículos con búsqueda y marcadores, tests con corrección, simulacro y repaso.</p><div class="tags"><span class="tag">Astro / TypeScript</span><span class="tag">Cloudflare Workers</span><span class="tag">Oposiciones</span></div><div class="pf"><a class="pl" href="https://constituopo.amzdev.workers.dev/" target="_blank" rel="noopener noreferrer">Abrir la web ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/StreetQuest" target="_blank" rel="noopener noreferrer" aria-label="Explorar StreetQuest en GitHub"><img src="assets/projects/streetquest.webp" alt="Miniatura ilustrada de StreetQuest" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">04 / v1.0.0 · Windows</span><h3 class="pt">StreetQuest</h3><p class="pd2">Para aprender las calles de un municipio español: descarga su mapa de OpenStreetMap, estúdialo y juega sin conexión, con progreso y repaso. Aplicación portable de código abierto, sin firma de código.</p><div class="tags"><span class="tag">React / TypeScript</span><span class="tag">Electron</span><span class="tag">OpenStreetMap</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/StreetQuest/releases/latest" target="_blank" rel="noopener noreferrer">Descargar ↗</a> <a class="pl" href="https://github.com/AngelmzDev/StreetQuest" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/hwpill_gadget" target="_blank" rel="noopener noreferrer" aria-label="Explorar hwpill_gadget en GitHub"><img src="assets/projects/hwpill-gadget.webp" alt="Mascota de hwpill_gadget y captura de su panel con FPS, CPU, GPU, RAM y VRAM" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">05 / Funcional · probado en Windows 11</span><h3 class="pt">hwpill_gadget</h3><p class="pd2">Para vigilar el equipo sin estorbar: monitor flotante de FPS, CPU, GPU, RAM y VRAM, con métricas a elegir, siempre encima y sin telemetría. Código abierto (MIT).</p><div class="tags"><span class="tag">Python / tkinter</span><span class="tag">psutil / NVML</span><span class="tag">Windows</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/hwpill_gadget" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/Awtop" target="_blank" rel="noopener noreferrer" aria-label="Explorar Awtop en GitHub"><img src="assets/projects/awtop.webp" alt="Miniatura ilustrada de Awtop" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">06 / v1.0.0 · Descarga para Windows</span><h3 class="pt">Awtop</h3><p class="pd2">Para seguir un vídeo, una llamada o una referencia mientras trabajas en otra aplicación: elige una ventana de Windows, mantenla por encima de las demás y retira su prioridad cuando quieras. Incluye código e instrucciones de compilación.</p><div class="tags"><span class="tag">C# / .NET</span><span class="tag">Windows</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/Awtop" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/Java-Mastery-Notes" target="_blank" rel="noopener noreferrer" aria-label="Explorar Java-Mastery-Notes en GitHub"><img src="assets/projects/java-mastery-notes.webp" alt="Miniatura ilustrada de Java-Mastery-Notes" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">07 / Activo · con web de estudio</span><h3 class="pt">Java-Mastery-Notes</h3><p class="pd2">Para ordenar y practicar Java básico de DAM: web de estudio con temas desde los fundamentos hasta mapas (Hashtable y HashMap), ejercicios con soluciones y un laboratorio de trazas. Reúne ejemplos didácticos propios y apuntes aportados, con su procedencia indicada.</p><div class="tags"><span class="tag">Java</span><span class="tag">Apuntes</span></div><div class="pf"><a class="pl" href="https://angelmzdev.github.io/Java-Mastery-Notes/" target="_blank" rel="noopener noreferrer">Ver la web de estudio ↗</a> <a class="pl" href="https://github.com/AngelmzDev/Java-Mastery-Notes" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/instagram-auto-publisher" target="_blank" rel="noopener noreferrer" aria-label="Explorar instagram-auto-publisher en GitHub"><img src="assets/projects/instagram-auto-publisher.webp" alt="Miniatura ilustrada de instagram-auto-publisher" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">08 / Guía publicada</span><h3 class="pt">instagram-auto-publisher</h3><p class="pd2">Para automatizar publicaciones por la vía oficial: guía paso a paso y prompts para construir con apoyo de IA un publicador de carruseles en Python con la API de Instagram. Es documentación; no incluye el código final.</p><div class="tags"><span class="tag">Guía</span><span class="tag">Automatización</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/instagram-auto-publisher" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
+<article class="pj" role="listitem"><a class="project-image" href="https://github.com/AngelmzDev/Wazuh-SOC-lab" target="_blank" rel="noopener noreferrer" aria-label="Explorar Wazuh-SOC-lab en GitHub"><img src="assets/projects/wazuh-soc-lab.webp" alt="Miniatura ilustrada de Wazuh-SOC-lab" width="1280" height="720" loading="lazy" decoding="async"><span class="image-arrow" aria-hidden="true">↗</span></a><div class="project-body"><span class="pn">09 / Laboratorio de aprendizaje</span><h3 class="pt">Wazuh-SOC-lab</h3><p class="pd2">Para aprender a instalar y administrar un SIEM: laboratorio documentado de Wazuh All-in-One sobre Ubuntu Server, con guías de instalación, operación y resolución de problemas y una utilidad para restablecer contraseñas. No es un entorno de producción.</p><div class="tags"><span class="tag">Linux / Wazuh</span><span class="tag">Laboratorio</span></div><div class="pf"><a class="pl" href="https://github.com/AngelmzDev/Wazuh-SOC-lab" target="_blank" rel="noopener noreferrer">Explorar el proyecto ↗</a></div></div></article>
 </div>
   </section>
 
   <!-- ABOUT -->
-  <section id="about" aria-label="Sobre mí">
+  <section id="about" aria-labelledby="ah">
     <p class="sl ">02 — sobre mí</p>
+    <h2 class="sr-only" id="ah">Sobre mí</h2>
     <div class="bento" role="list">
       <article class="bc s7 " role="listitem">
-        <p class="btext">Soy <strong>AngelmzDev</strong>, técnico en <strong>Sistemas Microinformáticos y Redes (SMR), formado en IES Ignacio Ellacuría</strong>, y estudiante de <strong>DAM en CES Juan Pablo II</strong>, en Madrid. Mi experiencia de prácticas en sistemas y redes es la base desde la que me oriento al desarrollo de software.<br><br>Practico Java, documento lo que aprendo y construyo proyectos personales con IA como apoyo. Son proyectos personales con los que aprendo construyendo. Mi experiencia profesional corresponde a sistemas y otras responsabilidades; el desarrollo lo construyo mediante formación y proyectos propios.</p>
+        <p class="btext">Soy <strong>Ángel</strong>, técnico en <strong>Sistemas Microinformáticos y Redes (SMR), formado en IES Ignacio Ellacuría</strong>, y estudiante de <strong>DAM en CES Juan Pablo II</strong>, en Madrid. Mi experiencia de prácticas en sistemas y redes es la base desde la que me oriento al desarrollo de software.<br><br>Practico Java, documento lo que aprendo y construyo proyectos personales con IA como apoyo. Soy autodidacta y aprendo de forma práctica, resolviendo problemas. Me interesan el desarrollo de software, la automatización, la administración de sistemas, la ciberseguridad y la inteligencia artificial. Inglés B2. Mi experiencia profesional corresponde a sistemas y otras responsabilidades; el desarrollo lo construyo mediante formación y proyectos propios.</p>
       </article>
       <article class="bc s5  " role="listitem">
         <div class="sg2">
-          <div><div class="sn" data-count="5" data-suffix="">5</div><div class="slb">Proyectos destacados</div></div>
+          <div><div class="sn" data-count="9" data-suffix="">9</div><div class="slb">Proyectos destacados</div></div>
           <div><div class="sn">DAM</div><div class="slb">En curso</div></div>
           <div><div class="sn" data-count="1" data-suffix="">1</div><div class="slb">Canal YouTube</div></div>
           <div><div class="sn">SMR</div><div class="slb">Título obtenido</div></div>
@@ -98,7 +128,7 @@
       </article>
       <article class="bc s7 " role="listitem">
         <p class="nwl">Experiencia técnica · prácticas</p>
-        <h2 class="ytc">Sistemas y redes · Grupo Educativo</h2>
+        <h3 class="ytc">Sistemas y redes · Grupo Educativo</h3>
         <p class="btext">Administración de redes Ubiquiti: instalación y configuración de switches, VLAN y reglas de firewall; análisis de DNS, DHCP, routing y latencia para resolver incidencias.<br><br>Gestión de usuarios y contraseñas en Windows y Linux, aplicación y ajuste de GPO para aulas y equipos docentes, y soporte de hardware y software.</p>
       </article>
       <article class="bc s5  " role="listitem">
@@ -117,26 +147,28 @@
   <section id="stack" aria-labelledby="sh">
     <p class="sl ">03 — formación</p>
     <h2 class="st  " id="sh">Una base sólida.<br>Un camino <em>abierto.</em></h2>
-    <div class="learn  " role="note" aria-label="Tecnologías en formación">
+    <div class="learn  " role="note" aria-label="Formación y habilidades">
       <p><strong>DAM en curso · CES Juan Pablo II.</strong> Formación previa: título de Técnico en Sistemas Microinformáticos y Redes (SMR).</p>
       <p>Java es mi foco práctico actual. SQL y HTML/CSS forman parte de mi aprendizaje; utilizo Git/GitHub para organizar y compartir proyectos. Los niveles varían y sigo consolidando autonomía. Uso IA como apoyo para explorar soluciones y documentar, revisando los resultados.</p>
-      <div class="learn-list" aria-label="Estado actual">
-        <span class="learn-item">Java · fundamentos y POO en práctica</span>
-        <span class="learn-item">SQL · en aprendizaje</span>
-        <span class="learn-item">Git/GitHub · uso en proyectos</span>
-        <span class="learn-item">HTML/CSS · bases en progreso</span>
-        <span class="learn-item">Sistemas y redes · base SMR</span>
-        <span class="learn-item">Hoja de ruta · 2026/2027</span>
+      <p><strong>Habilidades técnicas</strong></p>
+      <div class="learn-list skills" role="list" aria-label="Habilidades técnicas por categoría">
+        <div class="learn-item" role="listitem"><h3>Lenguajes</h3><p><strong>Práctica:</strong> Java (fundamentos y POO)</p><p><strong>Aprendiendo:</strong> Python, JavaScript, TypeScript, Kotlin, C#, SQL</p></div>
+        <div class="learn-item" role="listitem"><h3>Desarrollo web</h3><p><strong>Aprendiendo:</strong> HTML, CSS, React, Astro</p></div>
+        <div class="learn-item" role="listitem"><h3>Aplicaciones</h3><p><strong>Aprendiendo:</strong> Electron, Android, interfaces</p></div>
+        <div class="learn-item" role="listitem"><h3>Bases de datos</h3><p><strong>Aprendiendo:</strong> SQL, MySQL, PostgreSQL, SQLite, Hibernate</p></div>
+        <div class="learn-item" role="listitem"><h3>Sistemas operativos</h3><p><strong>Práctica:</strong> Windows, Linux, usuarios, GPO</p><p><strong>Aprendiendo:</strong> Ubuntu Server</p></div>
+        <div class="learn-item" role="listitem"><h3>Redes</h3><p><strong>Práctica:</strong> Ubiquiti, VLAN, firewall, DNS, DHCP, routing</p></div>
+        <div class="learn-item" role="listitem"><h3>Ciberseguridad</h3><p><strong>Aprendiendo:</strong> Wazuh, fundamentos</p></div>
+        <div class="learn-item" role="listitem"><h3>Automatización</h3><p><strong>Aprendiendo:</strong> Python, Bash, PowerShell</p></div>
+        <div class="learn-item" role="listitem"><h3>Inteligencia artificial</h3><p><strong>Práctica:</strong> IA como apoyo al desarrollo</p><p><strong>Aprendiendo:</strong> IA local, MCP</p></div>
+        <div class="learn-item" role="listitem"><h3>Herramientas</h3><p><strong>Práctica:</strong> Git y GitHub</p><p><strong>Aprendiendo:</strong> IntelliJ IDEA, VS Code, Android Studio, Docker</p></div>
       </div>
       <p><strong>Hoja de ruta 2026/2027:</strong> profundizar en Java y SQL, acceso a datos y Hibernate, interfaces, servicios y aplicaciones móviles. JavaScript, React, Kotlin y Python son tecnologías por explorar o consolidar; Odoo es la referencia del centro para ERP/CRM. Esta hoja de ruta no representa dominio profesional.</p>
-      <p><strong>Formación complementaria:</strong> Desarrollo web para comercio electrónico y Administrador de oficinas, en la Escuela Superior de Informática.</p>
+      <p><strong>Formación complementaria:</strong> Desarrollo web para comercio electrónico (IFCD022PO) y Empleado/Administrador de Oficinas, en la Escuela Superior de Informática.</p>
+      <p><strong>Idiomas:</strong> inglés B2.</p>
       <p><strong>Linux · Hack4u:</strong> curso de Linux. <a href="https://hack4u.io/certificate/1841-9034-8259-6884" target="_blank" rel="noopener noreferrer">Consultar certificado ↗</a></p>
     </div>
   </section>
-
-  <div class="sdiv" aria-hidden="true"><span class="sdiv-dot"></span></div>
-
-
 
   <div class="sdiv" aria-hidden="true"><span class="sdiv-dot"></span></div>
 
@@ -165,6 +197,7 @@
         </a>
       </div>
     </div>
+    <img class="sh-sueno" src="assets/scroll/dormido.webp" alt="Ilustración de Ángel dormido junto a unas cajas" loading="lazy">
   </section>
 </main>
 
@@ -174,6 +207,6 @@
 </footer>
 
 
-<noscript><p class="noscript-note">El contenido y los enlaces funcionan sin JavaScript. Actívalo para controlar el vídeo y abrir el menú interactivo.</p></noscript>
+<noscript><p class="noscript-note">El contenido y los enlaces funcionan sin JavaScript. Actívalo para abrir el menú interactivo.</p></noscript>
 </body>
 </html>
